@@ -23,22 +23,18 @@ for i in [1]:
     t.penup()
     t.goto(setting)
     t.pendown()
-    t.pensize(2)
+    t.pensize(1)
 
 
 for start in range(1 , 750 + 1):
-    # print(f"start:{start}")
-    t.setx((start / 1 - 500))
     t.color(r(start))
-    x = c(start)
-
-    time = 0
-    while x not in [1]:
-        time += 1
-        x = c(x)
     t.up()
-    t.sety(time - 350)
+    t.goto(setting)
     t.down()
+    x = start
+    while x != 1:
+        x = c(x)
+        t.goto(t.xcor() + 1 , x - 350)
 
 
 t.mainloop()
