@@ -1,9 +1,24 @@
 s = 1
-clear = not False
+
+c = True
+clear = False
+
+while c:
+    prompt = input("Do you want clear? (y/n) >>> ")
+    if prompt.lower() in ["y" , "yes" , "true"]:
+        clear = True
+        c = False
+    elif prompt.lower() in ["n" , "no" , "false"]:
+        clear = False
+        c = False
+    else:
+        print("Invalid input. Please enter \"y\" or \"n\".")
+        
+
 import turtle as t
 from Collatz import collatz as c
 from rainbow import rainbow_color as r
-for i in [1]:
+for i in ["setting background"]:
     seter = t.Turtle()
     seter.hideturtle()
     setting = (-500 , -350)
